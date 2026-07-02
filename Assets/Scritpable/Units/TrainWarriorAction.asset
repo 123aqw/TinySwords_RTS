@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6f2f8e9c280f04dfab27405601fd219c, type: 3}
+  m_Name: TrainWarriorAction
+  m_EditorClassIdentifier: 
+  Icon: {fileID: -1128877259348223133, guid: 71c66d3d9f9614183bd6c6f4774e4694, type: 3}
+  ActionName: "\u9A91\u58EB"
+  Guid: 1cb21cb7-fee0-4825-a811-cd41e16412d2
+  m_UnitPrefab: {fileID: 6875062547233289881, guid: 866e9dbce44189349a7e158a464fc5b4, type: 3}
+  m_GoldCost: 60
+  m_WoodCost: 80

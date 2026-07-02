@@ -1,0 +1,102 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - GameManager
+  - PathfindingManager
+  - TilemapManager
+  - Building
+  - GoldMine
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - Unit
+  - Tree
+  - GoldMine
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Water
+    uniqueID: 884250365
+    locked: 0
+  - name: Rock
+    uniqueID: 4107635541
+    locked: 0
+  - name: Foam
+    uniqueID: 1726357601
+    locked: 0
+  - name: Elevations
+    uniqueID: 1406669621
+    locked: 0
+  - name: Unbuildable
+    uniqueID: 3085501661
+    locked: 0
+  - name: Walkable
+    uniqueID: 2603945885
+    locked: 0
+  - name: Bridge
+    uniqueID: 1126943571
+    locked: 0
+  - name: UnderTerrain
+    uniqueID: 2177189859
+    locked: 0
+  - name: Overlay
+    uniqueID: 4109923619
+    locked: 0
+  - name: Tree
+    uniqueID: 980650113
+    locked: 0
+  - name: UI
+    uniqueID: 372795413
+    locked: 0
+  - name: Deco
+    uniqueID: 4028059887
+    locked: 0
+  - name: Sheep
+    uniqueID: 3492167553
+    locked: 0
+  - name: Player
+    uniqueID: 1461536339
+    locked: 0
+  - name: Enemy
+    uniqueID: 1381732773
+    locked: 0
+  - name: Projectiles
+    uniqueID: 2836293141
+    locked: 0
+  - name: Effect
+    uniqueID: 1913524939
+    locked: 0
+  - name: TextPopup
+    uniqueID: 918781339
+    locked: 0
